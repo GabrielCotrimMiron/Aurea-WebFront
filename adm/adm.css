@@ -1,0 +1,248 @@
+.adm-container {
+    max-width: 1000px;
+    min-height: 70vh;
+    padding-top: 40px;
+    padding-bottom: 48px;
+}
+
+.adm-intro {
+    padding: 0;
+    margin-bottom: 28px;
+}
+
+.adm-intro h1 {
+    color: var(--auGreen);
+    font-size: var(--heading-lg);
+    margin-bottom: 10px;
+}
+
+.adm-panel {
+    background-color: var(--auPureWhite);
+    border: 1px solid var(--auBlackDetail);
+    border-top: 4px solid var(--auYellow);
+    border-radius: 10px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px var(--auBlackDetail);
+}
+
+.adm-panel h2 {
+    color: var(--auGreen);
+    font-size: var(--heading-md);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    font-size: var(--text-small);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: var(--text-body);
+    color: var(--auBlack);
+    background-color: var(--auAlternateWhite);
+    border: 1px solid var(--auBlackDetail);
+    border-radius: 6px;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: 2px solid var(--auMidYellow);
+    background-color: var(--auWhite);
+}
+
+.form-actions,
+.list-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.adm-panel button {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: var(--text-small);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.adm-panel .button {
+    border: none;
+}
+
+.button-secondary {
+    padding: 10px 20px;
+    border: 1px solid var(--auGreen);
+    border-radius: 6px;
+    color: var(--auGreen);
+    background-color: var(--auPureWhite);
+}
+
+.button-secondary:hover {
+    background-color: var(--auAlternateWhite);
+}
+
+.button-danger {
+    padding: 10px 16px;
+    border: 1px solid #B42318;
+    border-radius: 6px;
+    color: #B42318;
+    background-color: var(--auPureWhite);
+}
+
+.button-danger:hover {
+    color: var(--auPureWhite);
+    background-color: #B42318;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.adm-panel button:focus-visible {
+    outline: 3px solid var(--auGreen);
+    outline-offset: 3px;
+}
+
+#mensagem {
+    margin-top: 14px;
+    color: var(--auGreen);
+    font-size: var(--text-small);
+    font-weight: 600;
+}
+
+#mensagem.erro {
+    color: #B42318;
+}
+
+#mensagem:empty {
+    display: none;
+}
+
+.list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.list-header h2 {
+    margin-bottom: 0;
+}
+
+#contador {
+    color: var(--auGreen);
+    background-color: var(--auWhite);
+    border: 1px solid var(--auYellow);
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-size: var(--text-small);
+}
+
+.search-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.search-field {
+    flex: 1;
+    min-width: 180px;
+}
+
+.user-list {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 20px;
+}
+
+.user-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    margin-bottom: 10px;
+    background-color: var(--auAlternateWhite);
+    border-left: 4px solid var(--auYellow);
+    border-radius: 6px;
+}
+
+.user-info {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.user-info strong {
+    display: block;
+    color: var(--auGreen);
+    font-size: var(--text-body);
+}
+
+.user-info span {
+    display: block;
+    font-size: var(--text-small);
+}
+
+.user-date {
+    margin-top: 4px;
+}
+
+.empty-message {
+    padding: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: var(--auBlack);
+    background-color: var(--auAlternateWhite);
+    border-radius: 6px;
+}
+
+.empty-message[hidden] {
+    display: none;
+}
+
+.list-actions {
+    justify-content: flex-end;
+}
+
+@media (max-width: 600px) {
+    .adm-container {
+        padding-top: 24px;
+    }
+
+    .adm-panel {
+        padding: 18px;
+    }
+
+    .adm-intro h1 {
+        font-size: var(--heading-md);
+    }
+
+    .user-item {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-controls {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-actions button {
+        flex: 1;
+    }
+}

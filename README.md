@@ -1,145 +1,141 @@
+
 # ☀️ Áurea Energia Sustentável
 
-**Projeto Prático 1 — Programação Web Front-End**
+**Projeto Prático — Programação Web Front-End**
 
-Aplicação web desenvolvida para a disciplina **EC47C — Programação Web Front-End**, no período letivo de 2026/02, da Universidade Tecnológica Federal do Paraná (UTFPR).
-
-O projeto apresenta a Áurea Energia Sustentável, uma empresa fictícia voltada à apresentação de soluções de energia solar.
+Aplicação web desenvolvida para a disciplina EC47C —
+Programação Web Front-End, da Universidade Tecnológica
+Federal do Paraná (UTFPR), no período de 2026/02.
 
 ---
 
 ## 🌱 Sobre o projeto
 
-A Áurea foi idealizada com o propósito de apresentar alternativas de energia solar para residências, empresas e propriedades rurais, incentivando o conhecimento sobre fontes de energia mais sustentáveis.
+A Áurea Energia Sustentável é uma empresa fictícia voltada
+à apresentação de soluções de energia solar para famílias,
+empresas e produtores rurais.
 
-O projeto está relacionado à **ODS 7 — Energia Limpa e Acessível**, que busca ampliar o acesso à energia confiável, sustentável, moderna e acessível.
-
-### Objetivos
-
-- Aplicar os conhecimentos de HTML5 e CSS3.
-- Desenvolver páginas web com uma estrutura organizada e semântica.
-- Criar uma interface visual consistente e responsiva.
-- Apresentar uma proposta de serviço relacionada à sustentabilidade.
+O projeto está relacionado à **ODS 7 — Energia Limpa e Acessível**,
+incentivando o conhecimento sobre fontes sustentáveis de energia.
 
 ---
 
-## 🖥️ Páginas desenvolvidas
+## 📚 Etapas do projeto
 
-### Página de login
+### Projeto 1 — HTML e CSS
 
-Página inicial do site, com campos de e-mail e senha e navegação para o cadastro.
+- Página de login.
+- Página de cadastro.
+- Página principal.
+- Layout responsivo.
+- Identidade visual e fontes externas.
+- Navegação entre páginas.
+- Links para os currículos dos integrantes.
 
-### Página de cadastro
+### Projeto 2 — JavaScript
 
-Formulário com cinco campos: nome, idade, e-mail, senha e confirmação de senha.
+- Página de administração de usuários.
+- Cadastro de nome e e-mail.
+- Registro automático da data e hora de envio.
+- Listagem dinâmica dos usuários.
+- Armazenamento no Local Storage.
+- Pesquisa por nome ou e-mail.
+- Limpeza dos campos do formulário.
+- Exclusão individual com confirmação.
+- Exclusão de todos os registros com confirmação.
 
-### Página principal
-
-Apresenta a empresa, suas propostas e soluções de energia solar, com menu de navegação, imagens, ícones, cartões informativos e links para os currículos dos integrantes.
-
-> **Observação:** esta etapa é um protótipo estático de Front-End. Os formulários demonstram a estrutura e a navegação entre páginas, sem autenticação real ou armazenamento de cadastros.
+Os dados são armazenados em uma única chave JSON,
+denominada `aureaUsuarios`.
 
 ---
 
 ## 🛠️ Tecnologias utilizadas
 
-- **HTML5:** estrutura e conteúdo das páginas.
-- **CSS3:** layout, cores, tipografia e responsividade.
-- **Google Fonts:** fontes Inter, Montserrat e Space Grotesk.
-- **SVG:** ícones utilizados na interface.
-- **GitHub Pages:** publicação do site.
+- HTML5
+- CSS3
+- JavaScript
+- API DOM
+- API Web Storage
+- Google Fonts
+- Git e GitHub
+- GitHub Pages
 
-O Projeto 1 concentra-se em HTML e CSS, sem utilização de frameworks.
+O projeto foi desenvolvido sem frameworks ou bibliotecas
+JavaScript externas.
 
 ---
 
 ## 📂 Estrutura do projeto
 
 ```text
-frontend-universidade-2/
+Aurea-WebFront/
 ├── assets/
-│   └── imagens e ícones SVG
+├── adm/
+│   ├── adm.html
+│   ├── adm.css
+│   └── adm.js
 ├── login/
 │   ├── cadastro.html
 │   ├── login.css
+│   └── login.js
 ├── main/
 │   ├── main.html
 │   ├── main.css
+│   └── main.js
 ├── shared/
 │   └── base.css
 ├── index.html
 └── README.md
 ```
 
-### Organização dos arquivos
-
-- `index.html`: página de login.
-- `login/cadastro.html`: página de cadastro.
-- `login/login.css`: estilos das páginas de acesso.
-- `main/main.html`: página principal da Áurea.
-- `main/main.css`: estilos específicos da página principal.
-- `shared/base.css`: estilos e variáveis compartilhados.
-- `assets/`: imagens e ícones utilizados no site.
-
 ---
 
 ## 🌐 Acesso ao projeto
 
-- **[Página de login](https://gabrielcotrimmiron.github.io/Aurea-WebFront/)**
-- **[Página de cadastro](https://gabrielcotrimmiron.github.io/Aurea-WebFront/login/cadastro.html)**
-- **[Página principal](https://gabrielcotrimmiron.github.io/Aurea-WebFront/main/main.html)**
+- [Página de login](https://gabrielcotrimmiron.github.io/Aurea-WebFront/)
+- [Página de cadastro](https://gabrielcotrimmiron.github.io/Aurea-WebFront/login/cadastro.html)
+- [Página principal](https://gabrielcotrimmiron.github.io/Aurea-WebFront/main/main.html)
+- [Administração de usuários](https://gabrielcotrimmiron.github.io/Aurea-WebFront/adm/adm.html)
+
 ---
 
-## 📝 Validações do Projeto
+## 💾 Armazenamento de dados
 
-### 🌐 Validação HTML (W3C)
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/GabrielCotrimMiron/Aurea-WebFront/blob/main/validacaoHtml_1.png" width="100%" alt="Validação HTML 1">
-    </td>
-    <td align="center">
-      <img src="https://github.com/GabrielCotrimMiron/Aurea-WebFront/blob/main/validacaoHtml_2.png" width="100%" alt="Validação HTML 2">
-    </td>
-    <td align="center">
-      <img src="https://github.com/GabrielCotrimMiron/Aurea-WebFront/blob/main/validacaoHtml_3.png" width="100%" alt="Validação HTML 3">
-    </td>
-  </tr>
-</table>
+A página administrativa utiliza o Local Storage do navegador
+para armazenar os usuários cadastrados.
 
-### 🎨 Validação CSS (W3C)
+Os registros são organizados em um objeto JSON contendo um
+vetor de usuários, com identificador, nome, e-mail e data.
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github.com/GabrielCotrimMiron/Aurea-WebFront/blob/main/validacaoCss_1.png" width="100%" alt="Validação CSS 1">
-    </td>
-    <td align="center">
-      <img src="https://github.com/GabrielCotrimMiron/Aurea-WebFront/blob/main/validacaoCss_2.png" width="100%" alt="Validação CSS 2">
-    </td>
-    <td align="center">
-      <img src="https://github.com/GabrielCotrimMiron/Aurea-WebFront/blob/main/validacaoCss_3.png" width="100%" alt="Validação CSS 3">
-    </td>
-  </tr>
-</table>
+Os dados permanecem disponíveis após a atualização da página,
+enquanto o armazenamento local do navegador for preservado.
+
+Por se tratar de uma aplicação Front-End, não há banco de dados
+remoto ou autenticação real de usuários.
 
 ---
 
 ## 👥 Integrantes
 
-- **Arthur Budny**
-- **Gabriel Cotrim Miron**
-- **Pedro Machado**
+- Arthur Budny
+- Gabriel Cotrim Miron
+- Pedro Machado
 
 ---
 
 ## 🎓 Informações acadêmicas
 
-**Disciplina:** EC47C — Programação Web Front-End  
-**Período:** 2026/02  
-**Professora:** Rosangela de Fátima Pereira Marquesone  
+**Disciplina:** EC47C — Programação Web Front-End
+
+**Período:** 2026/02
+
+**Professora:** Rosangela de Fátima Pereira Marquesone
+
+**Curso:** Engenharia de Software
+
 **Instituição:** Universidade Tecnológica Federal do Paraná — UTFPR
 
 ---
 
-*Projeto acadêmico desenvolvido com foco em desenvolvimento web e sustentabilidade.*
+*Projeto acadêmico desenvolvido com foco em tecnologia,
+desenvolvimento web e sustentabilidade.*

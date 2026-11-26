@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administração | Áurea Energia Sustentável</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="../assets/icone.png" type="image/png">
+
+
+    <link rel="stylesheet" href="../shared/base.css">
+    <link rel="stylesheet" href="../main/main.css">
+    <link rel="stylesheet" href="adm.css">
+
+    <script src="adm.js" defer></script>
+</head>
+
+<body>
+
+    <header id="topo">
+        <div class="container header-content">
+
+            <a href="../main/main.html" class="logo">Áurea</a>
+
+            <nav id="mainNav" aria-label="Menu principal">
+                <ul>
+                    <li>
+                        <a href="../main/main.html#inicio" class="nav-home">
+                            <img src="../assets/home_24dp_000000_FILL0_wght400_GRAD0_opsz24.svg" alt="" class="icon">
+                            Início
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../main/main.html#sobre">Sobre</a>
+                    </li>
+
+                    <li>
+                        <a href="../main/main.html#solucoes">Soluções</a>
+                    </li>
+
+                    <li>
+                        <a href="adm.html" class="button" aria-current="page">
+                            Adm
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="../index.html">Entrar</a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container adm-container">
+
+        <section class="adm-intro">
+            <h1>Administração de usuários</h1>
+            <p>
+                Cadastre, consulte e gerencie os usuários da Áurea
+                Energia Sustentável.
+            </p>
+        </section>
+
+        <section class="adm-panel">
+            <h2>Cadastrar usuário</h2>
+
+            <form id="formUsuario">
+
+                <div class="form-group">
+                    <label for="nome">Nome do usuário</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite o nome completo" maxlength="100"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="usuario@exemplo.com" maxlength="150"
+                        required>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="button">
+                        Cadastrar
+                    </button>
+
+                    <button type="button" id="limparCampos" class="button-secondary">
+                        Limpar campos
+                    </button>
+                </div>
+
+            </form>
+
+            <p id="mensagem" role="status" aria-live="polite"></p>
+        </section>
+
+        <section class="adm-panel">
+            <div class="list-header">
+                <h2>Usuários cadastrados</h2>
+                <span id="contador">0 usuários</span>
+            </div>
+
+            <div class="search-controls">
+
+                <div class="form-group">
+                    <label for="campoPesquisa">Pesquisar por</label>
+
+                    <select id="campoPesquisa">
+                        <option value="nome">Nome</option>
+                        <option value="email">E-mail</option>
+                    </select>
+                </div>
+
+                <div class="form-group search-field">
+                    <label for="pesquisa">Pesquisa</label>
+
+                    <input type="search" id="pesquisa" placeholder="Pesquisar usuário">
+                </div>
+
+            </div>
+
+            <ul id="listaUsuarios" class="user-list"></ul>
+
+            <p id="listaVazia" class="empty-message">
+                Nenhum usuário cadastrado.
+            </p>
+
+            <div class="list-actions">
+                <button type="button" id="excluirTodos" class="button-danger">
+                    Excluir todos
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+
+            <div>
+                <p class="logo">Áurea</p>
+                <p>Energia que nasce do sol. Futuro que cresce com você.</p>
+            </div>
+
+            <nav aria-label="Currículos dos integrantes">
+                <ul class="footer-links">
+                    <li>
+                        <a href="https://gabrielcotrimmiron.github.io/programacao-web-front-end/">
+                            Gabriel Miron
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://pedromachado-nt.github.io/CurriculoPedroMachado/">
+                            Pedro Machado
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://budnyy.github.io/frontend-universidade/">
+                            Arthur Budny
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+        </div>
+
+        <p class="container copyright">
+            © 2026 Áurea Energia Sustentável.
+            Todos os direitos reservados.
+        </p>
+    </footer>
+
+</body>
+
+</html>
